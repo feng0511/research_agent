@@ -1,0 +1,22 @@
+2026-03-18 23:43:29,486 - agent - ERROR - vector_store.py:81 - [加载知识库]/home/yuan/Projects/Agent_project/data/Learning to Match Prototype for Few-Shot Classification of Attacks and Faults in Smart Grids.pdf加载失败：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "/home/yuan/miniconda3/envs/yuanai/lib/python3.10/site-packages/langchain_community/document_loaders/parsers/pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/yuan/Projects/Agent_project/rag/vector_store.py", line 66, in load_document
+    documents:list[Document]=get_file_documents(path)
+  File "/home/yuan/Projects/Agent_project/rag/vector_store.py", line 51, in get_file_documents
+    return pdf_loader(read_path)
+  File "/home/yuan/Projects/Agent_project/utils/file_handler.py", line 40, in pdf_loader
+    return PyPDFLoader(filepath,password).load()
+  File "/home/yuan/miniconda3/envs/yuanai/lib/python3.10/site-packages/langchain_core/document_loaders/base.py", line 43, in load
+    return list(self.lazy_load())
+  File "/home/yuan/miniconda3/envs/yuanai/lib/python3.10/site-packages/langchain_community/document_loaders/pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "/home/yuan/miniconda3/envs/yuanai/lib/python3.10/site-packages/langchain_community/document_loaders/parsers/pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`

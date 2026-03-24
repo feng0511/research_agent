@@ -1,0 +1,66 @@
+2026-03-19 19:32:49,064 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:32:49,065 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|原型匹配网络能用来干什么
+2026-03-19 19:32:50,766 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-03-19 19:32:50,767 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '原型匹配网络的应用场景和用途'}
+2026-03-19 19:32:57,024 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 19:32:57,025 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 19:32:57,026 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】  
+原型匹配网络（如ProtoNet）用于评估未标记样本与类别原型之间的匹配程度，主要应用于少样本分类任务。其用途包括在智能电网中对攻击和故障进行少样本分类识别。
+
+【依据】  
+- 原型网络（ProtoNet）被用于为每种类别学习原型表示，以评估未标记样本与原型的匹配度 [参考资料1]。  
+- 匹配网络通过多层结构评估实例与原型之间的匹配程度 [参考资料2]。  
+- 为确保匹配分数可靠，系统设计了基于正负特征对的元过程，用于优化样本与ProtoNet计算出的类原型之间的匹配 [参考资料3]。
+
+【资料不足与建议】  
+暂无明显缺失。
+2026-03-19 19:39:20,503 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:39:20,503 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|原型匹配网络是什么
+2026-03-19 19:39:24,049 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-03-19 19:39:24,051 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '原型匹配网络 原理与应用'}
+2026-03-19 19:39:31,200 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 19:39:34,623 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 19:39:34,623 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】  
+原型匹配网络通过评估未标注样本与各类别原型之间的匹配程度，实现少样本分类任务。其核心是利用原型网络（ProtoNet）为每个类别学习原型表示，并基于样本与原型的距离计算匹配得分[参考资料2]。为提升匹配可靠性，还可引入元过程，利用正负特征对优化匹配分数[参考资料3]。
+
+【依据】  
+- 原型匹配网络用于评估实例与原型之间的匹配程度，匹配网络 $ V_\Theta $ 被构建为多层结构[参考资料1]。  
+- 原型网络（ProtoNet）被用来学习每类的原型表示，以评估未标注样本与原型的匹配度[参考资料2]。  
+- 为确保匹配分数可靠，设计了元过程，使用正负特征对进行优化[参考资料3]。
+
+【资料不足与建议】  
+暂无明显缺失。
+2026-03-19 19:40:51,604 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:40:51,604 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你好
+2026-03-19 19:41:05,538 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:41:05,538 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|原型匹配网络能用来干什么
+2026-03-19 19:41:07,622 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-03-19 19:41:07,622 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '原型匹配网络的应用场景和用途'}
+2026-03-19 19:41:13,129 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 19:41:15,748 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 19:41:15,749 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】  
+原型匹配网络（ProtoNet）主要用于评估未标注样本与类别原型之间的匹配程度，适用于小样本分类任务。其典型应用场景包括智能电网中对攻击与故障的少样本分类。
+
+【依据】  
+- 原型匹配网络用于学习各类别的原型表示，并评估未标注样本与这些原型的匹配程度 [参考资料1]。  
+- 该网络通过匹配函数（如多层网络 VΘ）计算实例与原型之间的匹配度 [参考资料2]。  
+- 为确保匹配得分可靠，系统设计了基于正负特征对的元过程 [参考资料3]。
+
+【资料不足与建议】  
+暂无明显缺失。
+2026-03-19 19:44:35,414 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:44:35,415 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|原型匹配网络是什么
+2026-03-19 19:44:39,385 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-03-19 19:44:39,385 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '原型匹配网络 原理与应用'}
+2026-03-19 19:44:48,107 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 19:44:50,650 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 19:44:50,650 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】  
+原型匹配网络（如ProtoNet）通过学习各类别的原型表示，用于评估未标注样本与这些原型之间的匹配程度，从而实现少样本分类。该方法在智能电网中的攻击与故障分类等任务中有应用。
+
+【依据】  
+- 原型网络（ProtoNet）被用于为每种类别学习原型表示 [参考资料2]。  
+- 该网络的核心目标是评估实例与原型之间的匹配程度 [参考资料1]。  
+- 为确保匹配分数可靠，设计了基于正负特征对的元过程来优化匹配 [参考资料3]。
+
+【资料不足与建议】  
+暂无明显缺失。

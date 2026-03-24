@@ -1,0 +1,15 @@
+2026-03-19 19:05:21,766 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:05:21,766 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|原型匹配网络能用来干什么
+2026-03-19 19:05:25,991 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-03-19 19:05:25,991 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': '原型匹配网络的应用场景'}
+2026-03-19 19:05:31,146 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-03-19 19:05:31,147 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 19:05:31,147 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】  
+原型匹配网络可用于评估未标记样本与原型之间的匹配程度。其应用场景包括智能电网中针对攻击和故障的少样本分类任务。
+
+【依据】  
+- 原型网络（ProtoNet）被用于为每类样本学习原型表示，以评估未标记样本与原型的匹配程度 [参考资料1]。  
+- 匹配网络 VΘ 被构建为多层结构，用于评估实例与原型之间的匹配程度 [参考资料2]。  
+
+【资料不足与建议】  
+暂无明显缺失。

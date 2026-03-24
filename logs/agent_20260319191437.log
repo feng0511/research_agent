@@ -1,0 +1,32 @@
+2026-03-19 19:14:38,223 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-19 19:14:38,223 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|请给我生成一份本月使用报告，包含核心数据和天气信息
+2026-03-19 19:14:39,516 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fill_context_for_report
+2026-03-19 19:14:39,516 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-03-19 19:14:39,517 - agent - INFO - middleware.py:21 - [tool monitor]工具fill_context_for_report调用成功
+2026-03-19 19:14:39,518 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-19 19:14:39,518 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|fill_context_for_report已经调用
+2026-03-19 19:14:40,668 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_id
+2026-03-19 19:14:40,668 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-03-19 19:14:40,668 - agent - INFO - middleware.py:21 - [tool monitor]工具get_user_id调用成功
+2026-03-19 19:14:40,669 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-19 19:14:40,669 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|1003
+2026-03-19 19:14:42,508 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_current_month
+2026-03-19 19:14:42,508 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-03-19 19:14:42,508 - agent - INFO - middleware.py:21 - [tool monitor]工具get_current_month调用成功
+2026-03-19 19:14:42,509 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-19 19:14:42,509 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|2025-01
+2026-03-19 19:14:46,056 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：fetch_external_data
+2026-03-19 19:14:46,057 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'user_id': '1003', 'month': '2025-01'}
+2026-03-19 19:14:46,057 - agent - INFO - middleware.py:21 - [tool monitor]工具fetch_external_data调用成功
+2026-03-19 19:14:46,058 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有9条消息。
+2026-03-19 19:14:46,058 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|{"特征": "状态监测覆盖扩大", "效率": "节电效率提升8%", "耗材": "维护耗材更换2次", "对比": "较上月巡检压力降低"}
+2026-03-19 19:14:47,528 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_user_location
+2026-03-19 19:14:47,528 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-03-19 19:14:47,529 - agent - INFO - middleware.py:21 - [tool monitor]工具get_user_location调用成功
+2026-03-19 19:14:47,529 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有11条消息。
+2026-03-19 19:14:47,529 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|深圳
+2026-03-19 19:14:50,546 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：get_weather
+2026-03-19 19:14:50,546 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'city': '深圳'}
+2026-03-19 19:14:50,547 - agent - INFO - middleware.py:21 - [tool monitor]工具get_weather调用成功
+2026-03-19 19:14:50,548 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有13条消息。
+2026-03-19 19:14:50,548 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|城市深圳天气为晴天，气温26摄氏度，南风1级，AQT21,最近6小时降雨概率极低。
