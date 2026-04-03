@@ -154,3 +154,79 @@ arXiv ID：1806.11202v1
 2. 关于Transformer架构的关键组件描述（如自注意力机制、位置编码、编码器-解码器结构等）；  
 3. 实验设置与主要结果（如在WMT 2014英德/英法翻译任务上的性能）。  
 建议补充该论文的正式出版信息或经同行评议的综述文献以支持准确回答。
+2026-04-03 19:33:16,094 - agent - INFO - middleware.py:34 - [log_before_model] 即将调用模型，带有 1 条消息。
+2026-04-03 19:33:16,095 - agent - DEBUG - middleware.py:35 - [log_before_model] HumanMessage | 代码实现
+2026-04-03 19:33:29,970 - agent - INFO - middleware.py:34 - [log_before_model] 即将调用模型，带有 1 条消息。
+2026-04-03 19:33:29,970 - agent - DEBUG - middleware.py:35 - [log_before_model] HumanMessage | transformer
+2026-04-03 19:33:33,877 - agent - INFO - middleware.py:18 - [research tool] 执行工具：explain_concept
+2026-04-03 19:33:33,877 - agent - INFO - middleware.py:19 - [research tool] 传入参数：{'concept': 'Transformer'}
+2026-04-03 19:33:44,596 - agent - INFO - middleware.py:22 - [research tool] 工具 explain_concept 调用成功
+2026-04-03 19:33:44,598 - agent - INFO - middleware.py:34 - [log_before_model] 即将调用模型，带有 3 条消息。
+2026-04-03 19:33:44,600 - agent - DEBUG - middleware.py:35 - [log_before_model] ToolMessage | 【问题回答】  
+资料不足，无法基于提供的参考资料对“Transformer”概念进行解释。
+
+【核心依据】  
+- 无可用参考资料。
+
+【研究趋势】  
+暂不适用。
+
+【资料不足与建议】  
+缺失项：关于Transformer模型的原始论文（如《Attention is All You Need》, 2017）或其他权威学术文献，包括其架构定义、自注意力机制、位置编码等核心要素的描述。  
+获取建议：补充引用Vaswani等人于2017年发表的原始论文，或近期综述性文献以支持准确、严谨的概念阐释。
+2026-04-03 19:33:48,124 - agent - INFO - middleware.py:18 - [research tool] 执行工具：search_arxiv
+2026-04-03 19:33:48,124 - agent - INFO - middleware.py:19 - [research tool] 传入参数：{'query': 'Transformer model Attention is All You Need'}
+2026-04-03 19:33:50,352 - agent - INFO - middleware.py:22 - [research tool] 工具 search_arxiv 调用成功
+2026-04-03 19:33:50,354 - agent - INFO - middleware.py:34 - [log_before_model] 即将调用模型，带有 5 条消息。
+2026-04-03 19:33:50,354 - agent - DEBUG - middleware.py:35 - [log_before_model] ToolMessage | 找到 5 篇相关论文：
+
+【论文 1】
+标题：Dilated Neighborhood Attention Transformer
+作者：Ali Hassani, Humphrey Shi
+年份：2022
+arXiv ID：2209.15001v3
+摘要：Transformers are quickly becoming one of the most heavily applied deep learning architectures across modalities, domains, and tasks. In vision, on top of ongoing efforts into plain transformers, hierarchical transformers have also gained significant attention, thanks to their performance and easy in...
+
+【论文 2】
+标题：Do You Even Need Attention? A Stack of Feed-Forward Layers Does Surprisingly Well on ImageNet
+作者：Luke Melas-Kyriazi
+年份：2021
+arXiv ID：2105.02723v1
+摘要：The strong performance of vision transformers on image classification and other vision tasks is often attributed to the design of their multi-head attention layers. However, the extent to which attention is responsible for this strong performance remains unclear. In this short report, we ask: is the...
+
+【论文 3】
+标题："All You Need" is Not All You Need for a Paper Title: On the Origins of a Scientific Meme
+作者：Anton Alyakin
+年份：2025
+arXiv ID：2512.19700v1
+摘要：The 2017 paper ''Attention Is All You Need'' introduced the Transformer architecture-and inadvertently spawned one of machine learning's most persistent naming conventions. We analyze 717 arXiv preprints containing ''All You Need'' in their titles (2009-2025), finding exponential growth ($R^2$ &gt; ...
+
+【论文 4】
+标题：Mask-Attention-Free Transformer for 3D Instance Segmentation
+作者：Xin Lai, Yuhui Yuan, Ruihang Chu 等
+年份：2023
+arXiv ID：2309.01692v1
+摘要：Recently, transformer-based methods have dominated 3D instance segmentation, where mask attention is commonly involved. Specifically, object queries are guided by the initial instance masks in the first cross-attention, and then iteratively refine themselves in a similar manner. However, we observe ...
+
+【论文 5】
+标题：Quit When You Can: Efficient Evaluation of Ensembles with Ordering Optimization
+作者：Serena Wang, Maya Gupta, Seungil You
+年份：2018
+arXiv ID：1806.11202v1
+摘要：Given a classifier ensemble and a set of examples to be classified, many examples may be confidently and accurately classified after only a subset of the base models in the ensemble are evaluated. This can reduce both mean latency and CPU while maintaining the high accuracy of the original ensemble....
+2026-04-03 19:33:54,864 - agent - INFO - middleware.py:18 - [research tool] 执行工具：rag_summarize
+2026-04-03 19:33:54,864 - agent - INFO - middleware.py:19 - [research tool] 传入参数：{'query': 'Attention is All You Need 2017 Vaswani Transformer architecture'}
+2026-04-03 19:34:06,166 - agent - INFO - middleware.py:22 - [research tool] 工具 rag_summarize 调用成功
+2026-04-03 19:34:06,168 - agent - INFO - middleware.py:34 - [log_before_model] 即将调用模型，带有 7 条消息。
+2026-04-03 19:34:06,168 - agent - DEBUG - middleware.py:35 - [log_before_model] ToolMessage | 【问题回答】  
+资料不足，无法提供关于《Attention is All You Need》（2017年，Vaswani 等人提出的 Transformer 架构）的具体内容总结。用户提供的参考资料为空，未包含论文原文、摘要、方法描述或实验结果等必要信息。
+
+【核心依据】  
+- 无有效参考资料可供引用。
+
+【研究趋势】  
+暂不适用。
+
+【资料不足与建议】  
+缺失项包括：论文全文或摘要、Transformer 架构的关键组件描述（如自注意力机制、位置编码）、实验设置与结果、与其他模型（如RNN、CNN）的对比数据。  
+建议补充来源：原始论文《Attention is All You Need》，作者 Ashish Vaswani 等，发表于 NeurIPS 2017；或权威综述文献中对该工作的准确转述。
