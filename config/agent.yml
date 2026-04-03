@@ -1,1 +1,4 @@
-external_data_path: data/external/records.csv
+research_mode: true
+default_top_k: 5
+enable_citation: true
+code_language: python
