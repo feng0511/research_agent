@@ -1,0 +1,6 @@
+2026-03-31 13:09:57,022 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-31 13:09:57,022 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你好
+2026-03-31 13:10:12,517 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-31 13:10:12,517 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你可以生成代码吗
+2026-03-31 13:10:41,403 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-31 13:10:41,403 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|用python实现一个简单算法

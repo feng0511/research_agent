@@ -1,0 +1,82 @@
+2026-03-24 18:18:35,707 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 18:18:35,707 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|给我讲一下yolo是什么
+2026-03-24 18:18:37,906 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-03-24 18:18:37,908 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'YOLO 目标检测原理与特点'}
+2026-03-24 18:18:45,089 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-03-24 18:18:45,090 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 18:18:45,091 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】  
+参考资料中未涉及 YOLO 目标检测的原理与特点。所给资料聚焦于基于原型网络（ProtoNet）和匹配网络的少样本分类方法，应用于智能电网中的攻击与故障识别，与 YOLO 无关。
+
+【证据与来源】  
+- 所有参考资料均描述 ProtoNet 提取特征并计算类原型，匹配网络用于学习自适应相似性，属于少样本分类框架 [参考资料1]。  
+- 输入数据被重塑为 29×4，输出为 32 维特征嵌入，匹配网络为含一个隐藏层的 MLP [参考资料2]。  
+- 系统通过正负特征对设计元过程以确保匹配分数可靠性 [参考资料3]。
+
+【资料不足与建议】  
+资料不足。缺失关于 YOLO（You Only Look Once）目标检测算法的结构、工作原理、损失函数、实时性特点或与其他检测器对比等任何信息。建议补充 YOLO 相关文献或技术文档以支持回答。
+2026-03-24 18:18:48,426 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-03-24 18:18:48,426 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'YOLO You Only Look Once object detection', 'max_results': 5}
+2026-03-24 18:18:57,056 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-03-24 18:18:57,058 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-24 18:18:57,058 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] UniMotion: A Unified Framework for Motion-Text-Vision Understanding and Generation
+作者：Ziyi Wang, Xinshun Wang, Shuang Chen, Yang Cong, Mengyuan Liu
+发布时间：2026-03-23T17:59:48Z
+链接：http://arxiv.org/abs/2603.22282v1
+摘要：We present UniMotion, to our knowledge the first unified framework for simultaneous understanding and generation of human motion, natural language, and RGB images within a single architecture. Existing unified models handle only restricted modality subsets (e.g., Motion-Text or static Pose-Image) and predominantly rely...
+
+[2] ThinkJEPA: Empowering Latent World Models with Large Vision-Language Reasoning Model
+作者：Haichao Zhang, Yijiang Li, Shwai He, Tushar Nagarajan, Mingfei Chen, Jianglin Lu, Ang Li, Yun Fu
+发布时间：2026-03-23T17:59:42Z
+链接：http://arxiv.org/abs/2603.22281v1
+摘要：Recent progress in latent world models (e.g., V-JEPA2) has shown promising capability in forecasting future world states from video observations. Nevertheless, dense prediction from a short observation window limits temporal context and can bias predictors toward local, low-level extrapolation, making it difficult to c...
+
+[3] The Dual Mechanisms of Spatial Reasoning in Vision-Language Models
+作者：Kelly Cui, Nikhil Prakash, Ayush Raina, David Bau, Antonio Torralba, Tamar Rott Shaham
+发布时间：2026-03-23T17:58:02Z
+链接：http://arxiv.org/abs/2603.22278v1
+摘要：Many multimodal tasks, such as image captioning and visual question answering, require vision-language models (VLMs) to associate objects with their properties and spatial relations. Yet it remains unclear where and how such associations are computed within VLMs. In this work, we show that VLMs rely on two concurrent m...
+
+[4] Little Red and Blue Dots: simply stratified Broad Line Regions
+作者：J. Scholtz, F. D'Eugenio, R. Maiolino, M. Brazzini, H. Übler, X. Ji, M. Perna, F. Sun
+发布时间：2026-03-23T17:57:55Z
+链接：http://arxiv.org/abs/2603.22277v1
+摘要：It has been claimed that a fraction of the so-called Little Red Dots (LRDs) are characterised by exponential broad line profiles, which have been ascribed to broadening from electron scattering by an ionised cocoon. In this work, we investigate the H$α$ broad line profiles of 32 AGN, including Little Red Dots (LRDs), L...
+
+[5] Scaling DoRA: High-Rank Adaptation via Factored Norms and Fused Kernels
+作者：Alexandra Zelenin, Alexandra Zhuravlyova
+发布时间：2026-03-23T17:57:24Z
+链接：http://arxiv.org/abs/2603.22276v1
+摘要：Weight-Decomposed Low-Rank Adaptation (DoRA) extends LoRA by decoupling weight magnitude from direction, but its forward pass requires the row-wise norm of W + sBA, a computation that every major framework we surveyed implements by materializing the dense [d_out, d_in] product BA. At d_in = 8192 and rank r = 384, a sin...
+2026-03-24 18:19:01,212 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-03-24 18:19:01,212 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'YOLOv1 YOLOv3 YOLOv5 object detection real-time', 'max_results': 5}
+2026-03-24 18:19:02,955 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-03-24 18:19:02,957 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有7条消息。
+2026-03-24 18:19:02,958 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] The Dual Mechanisms of Spatial Reasoning in Vision-Language Models
+作者：Kelly Cui, Nikhil Prakash, Ayush Raina, David Bau, Antonio Torralba, Tamar Rott Shaham
+发布时间：2026-03-23T17:58:02Z
+链接：http://arxiv.org/abs/2603.22278v1
+摘要：Many multimodal tasks, such as image captioning and visual question answering, require vision-language models (VLMs) to associate objects with their properties and spatial relations. Yet it remains unclear where and how such associations are computed within VLMs. In this work, we show that VLMs rely on two concurrent m...
+
+[2] Little Red and Blue Dots: simply stratified Broad Line Regions
+作者：J. Scholtz, F. D'Eugenio, R. Maiolino, M. Brazzini, H. Übler, X. Ji, M. Perna, F. Sun
+发布时间：2026-03-23T17:57:55Z
+链接：http://arxiv.org/abs/2603.22277v1
+摘要：It has been claimed that a fraction of the so-called Little Red Dots (LRDs) are characterised by exponential broad line profiles, which have been ascribed to broadening from electron scattering by an ionised cocoon. In this work, we investigate the H$α$ broad line profiles of 32 AGN, including Little Red Dots (LRDs), L...
+
+[3] Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration
+作者：Zakaria Mhammedi, James Cohan
+发布时间：2026-03-23T17:56:52Z
+链接：http://arxiv.org/abs/2603.22273v1
+摘要：The process of discovery requires active exploration -- the act of collecting new and informative data. However, efficient autonomous exploration remains a major unsolved problem. The dominant paradigm addresses this challenge by using Reinforcement Learning (RL) to train agents with intrinsic motivation, maximizing a ...
+
+[4] TiCo: Time-Controllable Training for Spoken Dialogue Models
+作者：Kai-Wei Chang, Wei-Chih Chen, En-Pei Hu, Hung-yi Lee, James Glass
+发布时间：2026-03-23T17:51:40Z
+链接：http://arxiv.org/abs/2603.22267v1
+摘要：We propose TiCo, a simple post-training method for enabling spoken dialogue models (SDMs) to follow time-constrained instructions and generate responses with controllable duration. This capability is valuable for real-world spoken language systems such as voice assistants and interactive agents, where controlling respo...
+
+[5] UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos
+作者：Gu Zhang, Qicheng Xu, Haozhe Zhang, Jianhan Ma, Long He, Yiming Bao, Zeyu Ping, Zhecheng Yuan
+发布时间：2026-03-23T17:49:12Z
+链接：http://arxiv.org/abs/2603.22264v1
+摘要：Dexterous manipulation remains challenging due to the cost of collecting real-robot teleoperation data, the heterogeneity of hand embodiments, and the high dimensionality of control. We present UniDex, a robot foundation suite that couples a large-scale robot-centric dataset with a unified vision-language-action (VLA) ...

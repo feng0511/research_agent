@@ -1,0 +1,4 @@
+2026-04-03 17:24:52,713 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:24:52,713 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你好
+2026-04-03 17:25:35,618 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:25:35,618 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你是什么模型

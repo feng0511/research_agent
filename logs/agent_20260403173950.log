@@ -1,0 +1,139 @@
+2026-04-03 17:40:15,992 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:40:15,992 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|给我搜索一下关于小样本学习相关的论文
+2026-04-03 17:40:21,553 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-04-03 17:40:21,553 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'few-shot learning', 'max_results': 5}
+2026-04-03 17:40:23,082 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-04-03 17:40:23,084 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-03 17:40:23,085 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] ActionParty: Multi-Subject Action Binding in Generative Video Games
+作者：Alexander Pondaven, Ziyi Wu, Igor Gilitschenski, Philip Torr, Sergey Tulyakov, Fabio Pizzati, Aliaksandr Siarohin
+发布时间：2026-04-02T17:59:58Z
+链接：http://arxiv.org/abs/2604.02330v1
+摘要：Recent advances in video diffusion have enabled the development of "world models" capable of simulating interactive environments. However, these models are largely restricted to single-agent settings, failing to control multiple agents simultaneously in a scene. In this work, we tackle a fundamental issue of action bin...
+
+[2] Modulate-and-Map: Crossmodal Feature Mapping with Cross-View Modulation for 3D Anomaly Detection
+作者：Alex Costanzino, Pierluigi Zama Ramirez, Giuseppe Lisanti, Luigi Di Stefano
+发布时间：2026-04-02T17:59:51Z
+链接：http://arxiv.org/abs/2604.02328v1
+摘要：We present ModMap, a natively multiview and multimodal framework for 3D anomaly detection and segmentation. Unlike existing methods that process views independently, our method draws inspiration from the crossmodal feature mapping paradigm to learn to map features across both modalities and views, while explicitly mode...
+
+[3] Grounded Token Initialization for New Vocabulary in LMs for Generative Recommendation
+作者：Daiwei Chen, Zhoutong Fu, Chengming Jiang, Haichao Zhang, Ran Zhou, Tan Wang, Chunnan Yao, Guoyao Li
+发布时间：2026-04-02T17:59:19Z
+链接：http://arxiv.org/abs/2604.02324v1
+摘要：Language models (LMs) are increasingly extended with new learnable vocabulary tokens for domain-specific tasks, such as Semantic-ID tokens in generative recommendation. The standard practice initializes these new tokens as the mean of existing vocabulary embeddings, then relies on supervised fine-tuning to learn their ...
+
+[4] Beyond Referring Expressions: Scenario Comprehension Visual Grounding
+作者：Ruozhen He, Nisarg A. Shah, Qihua Dong, Zilin Xiao, Jaywon Koo, Vicente Ordonez
+发布时间：2026-04-02T17:59:08Z
+链接：http://arxiv.org/abs/2604.02323v1
+摘要：Existing visual grounding benchmarks primarily evaluate alignment between image regions and literal referring expressions, where models can often succeed by matching a prominent named category. We explore a complementary and more challenging setting of scenario-based visual grounding, where the target must be inferred ...
+
+[5] Batched Contextual Reinforcement: A Task-Scaling Law for Efficient Reasoning
+作者：Bangji Yang, Hongbo Ma, Jiajun Fan, Ge Liu
+发布时间：2026-04-02T17:58:50Z
+链接：http://arxiv.org/abs/2604.02322v1
+摘要：Large Language Models employing Chain-of-Thought reasoning achieve strong performance but suffer from excessive token consumption that inflates inference costs. Existing efficiency methods such as explicit length penalties, difficulty estimators, or multi-stage curricula either degrade reasoning quality or require comp...
+2026-04-03 17:40:40,442 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:40:40,442 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|总结一下小样本学习发展现状
+2026-04-03 17:40:48,796 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-04-03 17:40:48,796 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'few-shot learning', 'max_results': 5}
+2026-04-03 17:40:50,116 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-04-03 17:40:50,117 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-03 17:40:50,117 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] ActionParty: Multi-Subject Action Binding in Generative Video Games
+作者：Alexander Pondaven, Ziyi Wu, Igor Gilitschenski, Philip Torr, Sergey Tulyakov, Fabio Pizzati, Aliaksandr Siarohin
+发布时间：2026-04-02T17:59:58Z
+链接：http://arxiv.org/abs/2604.02330v1
+摘要：Recent advances in video diffusion have enabled the development of "world models" capable of simulating interactive environments. However, these models are largely restricted to single-agent settings, failing to control multiple agents simultaneously in a scene. In this work, we tackle a fundamental issue of action bin...
+
+[2] Modulate-and-Map: Crossmodal Feature Mapping with Cross-View Modulation for 3D Anomaly Detection
+作者：Alex Costanzino, Pierluigi Zama Ramirez, Giuseppe Lisanti, Luigi Di Stefano
+发布时间：2026-04-02T17:59:51Z
+链接：http://arxiv.org/abs/2604.02328v1
+摘要：We present ModMap, a natively multiview and multimodal framework for 3D anomaly detection and segmentation. Unlike existing methods that process views independently, our method draws inspiration from the crossmodal feature mapping paradigm to learn to map features across both modalities and views, while explicitly mode...
+
+[3] Grounded Token Initialization for New Vocabulary in LMs for Generative Recommendation
+作者：Daiwei Chen, Zhoutong Fu, Chengming Jiang, Haichao Zhang, Ran Zhou, Tan Wang, Chunnan Yao, Guoyao Li
+发布时间：2026-04-02T17:59:19Z
+链接：http://arxiv.org/abs/2604.02324v1
+摘要：Language models (LMs) are increasingly extended with new learnable vocabulary tokens for domain-specific tasks, such as Semantic-ID tokens in generative recommendation. The standard practice initializes these new tokens as the mean of existing vocabulary embeddings, then relies on supervised fine-tuning to learn their ...
+
+[4] Beyond Referring Expressions: Scenario Comprehension Visual Grounding
+作者：Ruozhen He, Nisarg A. Shah, Qihua Dong, Zilin Xiao, Jaywon Koo, Vicente Ordonez
+发布时间：2026-04-02T17:59:08Z
+链接：http://arxiv.org/abs/2604.02323v1
+摘要：Existing visual grounding benchmarks primarily evaluate alignment between image regions and literal referring expressions, where models can often succeed by matching a prominent named category. We explore a complementary and more challenging setting of scenario-based visual grounding, where the target must be inferred ...
+
+[5] Batched Contextual Reinforcement: A Task-Scaling Law for Efficient Reasoning
+作者：Bangji Yang, Hongbo Ma, Jiajun Fan, Ge Liu
+发布时间：2026-04-02T17:58:50Z
+链接：http://arxiv.org/abs/2604.02322v1
+摘要：Large Language Models employing Chain-of-Thought reasoning achieve strong performance but suffer from excessive token consumption that inflates inference costs. Existing efficiency methods such as explicit length penalties, difficulty estimators, or multi-stage curricula either degrade reasoning quality or require comp...
+2026-04-03 17:41:10,027 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:41:10,027 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|给我介绍一下transformer
+2026-04-03 17:41:20,490 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-03 17:41:20,490 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'transformer'}
+2026-04-03 17:41:44,285 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-04-03 17:41:44,286 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-03 17:41:44,287 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】
+参考资料中提到的transformer主要用于对测量数据集执行线性变换，以及通过学习映射函数将输入测量转换到特征空间，以实现对新实例的泛化能力。这些描述主要集中在特定的应用场景下，如少样本分类问题中的原型匹配。
+
+【证据与来源】
+- 用于执行测量数据集上的线性变换[参考资料1]
+- 学习一个参数化的映射函数fψ : RD→ RZ，该函数将输入测量转换为特征空间，以便能够泛化至新的实例[参考资料2]
+
+【资料不足与建议】
+暂无明显缺失。但提供的信息主要围绕着transformer在特定上下文（即少数样本分类）中的应用，对于transformer模型的一般概念、架构及其广泛的应用领域没有详细说明。如果需要更全面地了解transformer，请查阅更多相关文献。
+2026-04-03 17:42:09,263 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-04-03 17:42:09,264 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'transformer introduction', 'max_results': 5}
+2026-04-03 17:42:10,811 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-04-03 17:42:10,812 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-03 17:42:10,813 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] Hot Rocks Survey V: Secondary Eclipse Photometry of GJ 3473 b with JWST/MIRI
+作者：Måns Holmberg, Hannah Diamond-Lowe, João M. Mendonça, Daniel Kitzmann, Néstor Espinoza, Natalie H. Allen, Prune C. August, Mark Fortune
+发布时间：2026-04-02T17:59:59Z
+链接：http://arxiv.org/abs/2604.02332v1
+摘要：JWST is transforming our ability to characterise small exoplanets, from sub-Neptunes to rocky worlds. A key open question is whether highly irradiated rocky planets can retain atmospheres or are stripped bare by stellar irradiation -- a boundary that remains to be mapped observationally. Here we present the first JWST ...
+
+[2] Steerable Visual Representations
+作者：Jona Ruthardt, Manu Gaur, Deva Ramanan, Makarand Tapaswi, Yuki M. Asano
+发布时间：2026-04-02T17:59:49Z
+链接：http://arxiv.org/abs/2604.02327v1
+摘要：Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them towar...
+
+[3] A construction of 2-arc-transitive non-solvable covers of complete graphs
+作者：Jiyong Chen, Cai Heng Li, Ci Xuan Wu, Yan Zhou Zhu
+发布时间：2026-04-02T17:57:30Z
+链接：http://arxiv.org/abs/2604.02316v1
+摘要：We construct connected $2$-arc-transitive covers of complete graphs with non-abelian characteristically simple transformation groups. This solves the existence problem for non-solvable $2$-arc-transitive covers of complete graphs.
+
+[4] Topological Effects in Neural Network Field Theory
+作者：Christian Ferko, James Halverson, Vishnu Jejjala, Brandon Robinson
+发布时间：2026-04-02T17:55:31Z
+链接：http://arxiv.org/abs/2604.02313v1
+摘要：Neural network field theory formulates field theory as a statistical ensemble of fields defined by a network architecture and a density on its parameters. We extend the construction to topological settings via the inclusion of discrete parameters that label the topological quantum number. We recover the Berezinskii--Ko...
+
+[5] Trapping and commutative Boolean networks
+作者：Maximilien Gadouleau
+发布时间：2026-04-02T17:44:49Z
+链接：http://arxiv.org/abs/2604.02303v1
+摘要：A Boolean network (BN) is a transformation of the set of Boolean configurations of a given length. A trapspace of a BN is a subcube invariant by the BN; a principal trapspace is the smallest trapspace containing a given configuration; a minimal trapspace is one that does not contain any smaller trapspace. In an unrelat...
+2026-04-03 17:42:30,390 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:42:30,391 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|总结一下这些论文内容
+2026-04-03 17:42:50,085 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：list_local_papers
+2026-04-03 17:42:50,085 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{}
+2026-04-03 17:42:50,089 - agent - INFO - middleware.py:21 - [tool monitor]工具list_local_papers调用成功
+2026-04-03 17:42:50,090 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-03 17:42:50,090 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|共找到1篇/份文献：
+[1] Learning to Match Prototype for Few-Shot Classification of Attacks and Faults in Smart Grids.pdf | 3737.4KB | 更新于2026-03-13 09:36
+2026-04-03 17:43:06,914 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-03 17:43:06,915 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'Learning to Match Prototype for Few-Shot Classification of Attacks and Faults in Smart Grids'}
+2026-04-03 17:43:27,026 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-04-03 17:43:27,027 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-03 17:43:27,028 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】
+该研究提出了一种基于原型匹配的学习方法（L2MP），用于智能电网中攻击和故障的少样本分类问题，通过学习如何更好地匹配原型来提高分类性能。建议进一步关注模型的具体实现细节及其在实际场景中的应用效果。
+
+【证据与来源】
+- 该论文发表于《IEEE TRANSACTIONS ON CYBERNETICS》，旨在解决智能电网中由于数据稀缺而导致的攻击和故障分类难题[参考资料1]。
+- L2MP方法通过改进传统的原型网络，增强了对少量标注样本的学习能力，从而能够在有限的数据条件下准确地区分不同的攻击类型或系统故障[参考资料2]。
+
+【资料不足与建议】
+暂无明显缺失。但为了更全面地理解L2MP方法的实际效能，建议查阅更多关于实验设置、对比分析以及案例研究的信息。

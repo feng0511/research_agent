@@ -1,0 +1,89 @@
+2026-04-03 17:48:22,479 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:48:22,479 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你好
+2026-04-03 17:48:33,381 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-03 17:48:33,381 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你是什么模型
+2026-04-03 17:48:50,201 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-03 17:48:50,202 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|给我讲一下transformer
+2026-04-03 17:48:55,013 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：rag_summarize
+2026-04-03 17:48:55,013 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'transformer'}
+2026-04-03 17:49:10,693 - agent - INFO - middleware.py:21 - [tool monitor]工具rag_summarize调用成功
+2026-04-03 17:49:10,695 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-03 17:49:10,696 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|【结论】
+根据提供的参考资料，transformer被用于执行线性转换以处理测量数据集，并且学习从输入测量到特征空间的映射函数。这有助于将新实例泛化到已学得的特征空间中。
+
+【证据与来源】
+- transformer用于对测量数据集执行线性变换[参考资料1]。
+- 学习一个参数为ψ的映射函数fψ : RD→ RZ，该函数将输入测量转换成特征空间，从而能够泛化到新的实例上[参考资料2]。
+
+【资料不足与建议】
+暂无明显缺失。
+2026-04-03 17:50:23,403 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-03 17:50:23,403 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|参考arvix文献
+2026-04-03 17:50:28,208 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-04-03 17:50:28,208 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'transformer', 'max_results': 5}
+2026-04-03 17:50:30,242 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-04-03 17:50:30,243 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-03 17:50:30,244 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] Hot Rocks Survey V: Secondary Eclipse Photometry of GJ 3473 b with JWST/MIRI
+作者：Måns Holmberg, Hannah Diamond-Lowe, João M. Mendonça, Daniel Kitzmann, Néstor Espinoza, Natalie H. Allen, Prune C. August, Mark Fortune
+发布时间：2026-04-02T17:59:59Z
+链接：http://arxiv.org/abs/2604.02332v1
+摘要：JWST is transforming our ability to characterise small exoplanets, from sub-Neptunes to rocky worlds. A key open question is whether highly irradiated rocky planets can retain atmospheres or are stripped bare by stellar irradiation -- a boundary that remains to be mapped observationally. Here we present the first JWST ...
+
+[2] Steerable Visual Representations
+作者：Jona Ruthardt, Manu Gaur, Deva Ramanan, Makarand Tapaswi, Yuki M. Asano
+发布时间：2026-04-02T17:59:49Z
+链接：http://arxiv.org/abs/2604.02327v1
+摘要：Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them towar...
+
+[3] A construction of 2-arc-transitive non-solvable covers of complete graphs
+作者：Jiyong Chen, Cai Heng Li, Ci Xuan Wu, Yan Zhou Zhu
+发布时间：2026-04-02T17:57:30Z
+链接：http://arxiv.org/abs/2604.02316v1
+摘要：We construct connected $2$-arc-transitive covers of complete graphs with non-abelian characteristically simple transformation groups. This solves the existence problem for non-solvable $2$-arc-transitive covers of complete graphs.
+
+[4] Topological Effects in Neural Network Field Theory
+作者：Christian Ferko, James Halverson, Vishnu Jejjala, Brandon Robinson
+发布时间：2026-04-02T17:55:31Z
+链接：http://arxiv.org/abs/2604.02313v1
+摘要：Neural network field theory formulates field theory as a statistical ensemble of fields defined by a network architecture and a density on its parameters. We extend the construction to topological settings via the inclusion of discrete parameters that label the topological quantum number. We recover the Berezinskii--Ko...
+
+[5] Trapping and commutative Boolean networks
+作者：Maximilien Gadouleau
+发布时间：2026-04-02T17:44:49Z
+链接：http://arxiv.org/abs/2604.02303v1
+摘要：A Boolean network (BN) is a transformation of the set of Boolean configurations of a given length. A trapspace of a BN is a subcube invariant by the BN; a principal trapspace is the smallest trapspace containing a given configuration; a minimal trapspace is one that does not contain any smaller trapspace. In an unrelat...
+2026-04-03 17:55:00,658 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-03 17:55:00,659 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|给我讲一下transformer
+2026-04-03 17:55:06,103 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-04-03 17:55:06,103 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'transformer', 'max_results': 5}
+2026-04-03 17:55:07,438 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-04-03 17:55:07,440 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-03 17:55:07,440 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] Hot Rocks Survey V: Secondary Eclipse Photometry of GJ 3473 b with JWST/MIRI
+作者：Måns Holmberg, Hannah Diamond-Lowe, João M. Mendonça, Daniel Kitzmann, Néstor Espinoza, Natalie H. Allen, Prune C. August, Mark Fortune
+发布时间：2026-04-02T17:59:59Z
+链接：http://arxiv.org/abs/2604.02332v1
+摘要：JWST is transforming our ability to characterise small exoplanets, from sub-Neptunes to rocky worlds. A key open question is whether highly irradiated rocky planets can retain atmospheres or are stripped bare by stellar irradiation -- a boundary that remains to be mapped observationally. Here we present the first JWST ...
+
+[2] Steerable Visual Representations
+作者：Jona Ruthardt, Manu Gaur, Deva Ramanan, Makarand Tapaswi, Yuki M. Asano
+发布时间：2026-04-02T17:59:49Z
+链接：http://arxiv.org/abs/2604.02327v1
+摘要：Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them towar...
+
+[3] A construction of 2-arc-transitive non-solvable covers of complete graphs
+作者：Jiyong Chen, Cai Heng Li, Ci Xuan Wu, Yan Zhou Zhu
+发布时间：2026-04-02T17:57:30Z
+链接：http://arxiv.org/abs/2604.02316v1
+摘要：We construct connected $2$-arc-transitive covers of complete graphs with non-abelian characteristically simple transformation groups. This solves the existence problem for non-solvable $2$-arc-transitive covers of complete graphs.
+
+[4] Topological Effects in Neural Network Field Theory
+作者：Christian Ferko, James Halverson, Vishnu Jejjala, Brandon Robinson
+发布时间：2026-04-02T17:55:31Z
+链接：http://arxiv.org/abs/2604.02313v1
+摘要：Neural network field theory formulates field theory as a statistical ensemble of fields defined by a network architecture and a density on its parameters. We extend the construction to topological settings via the inclusion of discrete parameters that label the topological quantum number. We recover the Berezinskii--Ko...
+
+[5] Trapping and commutative Boolean networks
+作者：Maximilien Gadouleau
+发布时间：2026-04-02T17:44:49Z
+链接：http://arxiv.org/abs/2604.02303v1
+摘要：A Boolean network (BN) is a transformation of the set of Boolean configurations of a given length. A trapspace of a BN is a subcube invariant by the BN; a principal trapspace is the smallest trapspace containing a given configuration; a minimal trapspace is one that does not contain any smaller trapspace. In an unrelat...

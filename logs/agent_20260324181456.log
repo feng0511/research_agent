@@ -1,0 +1,118 @@
+2026-03-24 18:15:02,108 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 18:15:02,109 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|你好
+2026-03-24 18:15:29,924 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有1条消息。
+2026-03-24 18:15:29,924 - agent - DEBUG - middleware.py:36 - [log_before_model]HumanMessage|查找一下yolo相关的论文
+2026-03-24 18:15:31,529 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-03-24 18:15:31,529 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'YOLO object detection', 'max_results': 8}
+2026-03-24 18:15:32,346 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-03-24 18:16:21,744 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有3条消息。
+2026-03-24 18:16:21,745 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] The Dual Mechanisms of Spatial Reasoning in Vision-Language Models
+作者：Kelly Cui, Nikhil Prakash, Ayush Raina, David Bau, Antonio Torralba, Tamar Rott Shaham
+发布时间：2026-03-23T17:58:02Z
+链接：http://arxiv.org/abs/2603.22278v1
+摘要：Many multimodal tasks, such as image captioning and visual question answering, require vision-language models (VLMs) to associate objects with their properties and spatial relations. Yet it remains unclear where and how such associations are computed within VLMs. In this work, we show that VLMs rely on two concurrent m...
+
+[2] Little Red and Blue Dots: simply stratified Broad Line Regions
+作者：J. Scholtz, F. D'Eugenio, R. Maiolino, M. Brazzini, H. Übler, X. Ji, M. Perna, F. Sun
+发布时间：2026-03-23T17:57:55Z
+链接：http://arxiv.org/abs/2603.22277v1
+摘要：It has been claimed that a fraction of the so-called Little Red Dots (LRDs) are characterised by exponential broad line profiles, which have been ascribed to broadening from electron scattering by an ionised cocoon. In this work, we investigate the H$α$ broad line profiles of 32 AGN, including Little Red Dots (LRDs), L...
+
+[3] Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration
+作者：Zakaria Mhammedi, James Cohan
+发布时间：2026-03-23T17:56:52Z
+链接：http://arxiv.org/abs/2603.22273v1
+摘要：The process of discovery requires active exploration -- the act of collecting new and informative data. However, efficient autonomous exploration remains a major unsolved problem. The dominant paradigm addresses this challenge by using Reinforcement Learning (RL) to train agents with intrinsic motivation, maximizing a ...
+
+[4] UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos
+作者：Gu Zhang, Qicheng Xu, Haozhe Zhang, Jianhan Ma, Long He, Yiming Bao, Zeyu Ping, Zhecheng Yuan
+发布时间：2026-03-23T17:49:12Z
+链接：http://arxiv.org/abs/2603.22264v1
+摘要：Dexterous manipulation remains challenging due to the cost of collecting real-robot teleoperation data, the heterogeneity of hand embodiments, and the high dimensionality of control. We present UniDex, a robot foundation suite that couples a large-scale robot-centric dataset with a unified vision-language-action (VLA) ...
+
+[5] DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming
+作者：Hung-Chieh Fang, Amber Xie, Jennifer Grannen, Kenneth Llontop, Dorsa Sadigh
+发布时间：2026-03-23T17:49:06Z
+链接：http://arxiv.org/abs/2603.22263v1
+摘要：Performing in-hand, contact-rich, and long-horizon dexterous manipulation remains an unsolved challenge in robotics. Prior hand dexterity works have considered each of these three challenges in isolation, yet do not combine these skills into a single, complex task. To further test the capabilities of dexterity, we prop...
+
+[6] Polymer identification via undetected photons using a low footprint nonlinear interferometer
+作者：Atta Ur Rehman Sherwani, Emma Pearce, Philipp Hildenstein, Felix Mauerhoff, Alexander Sahm, Katrin Paschke, Helen M. Chrzanowski, Sven Ramelow
+发布时间：2026-03-23T17:45:07Z
+链接：http://arxiv.org/abs/2603.22253v1
+摘要：Plastic pollution has become a critical global challenge, with microplastics pervading ecosystems and entering human food chains. Effectively monitoring this widespread contamination demands rapid, reliable, and portable material identification techniques that often elude conventional Raman and FTIR spectroscopy. Undet...
+
+[7] exaCB: Reproducible Continuous Benchmark Collections at Scale Leveraging an Incremental Approach
+作者：Jayesh Badwaik, Mathis Bode, Michal Rajski, Andreas Herten
+发布时间：2026-03-23T17:44:49Z
+链接：http://arxiv.org/abs/2603.22251v1
+摘要：The increasing heterogeneity of high-performance computing (HPC) systems and the transition to exascale architectures require systematic and reproducible performance evaluation across diverse workloads. While continuous integration (CI) ensures functional correctness in software engineering, performance and energy effi...
+
+[8] EgoGroups: A Benchmark For Detecting Social Groups of People in the Wild
+作者：Jeffri Murrugarra-Llerena, Pranav Chitale, Zicheng Liu, Kai Ao, Yujin Ham, Guha Balakrishnan, Paola Cascante-Bonilla
+发布时间：2026-03-23T17:43:49Z
+链接：http://arxiv.org/abs/2603.22249v1
+摘要：Social group detection, or the identification of humans involved in reciprocal interpersonal interactions (e.g., family members, friends, and customers and merchants), is a crucial component of social intelligence needed for agents transacting in the world. The few existing benchmarks for social group detection are lim...
+2026-03-24 18:16:27,440 - agent - INFO - middleware.py:17 - [tool monitor]执行工具：search_arxiv
+2026-03-24 18:16:27,440 - agent - INFO - middleware.py:18 - [tool monitor]传入参数：{'query': 'YOLOv8 OR YOLOv5 OR YOLOv3 object detection', 'max_results': 10}
+2026-03-24 18:16:28,854 - agent - INFO - middleware.py:21 - [tool monitor]工具search_arxiv调用成功
+2026-03-24 18:17:32,540 - agent - INFO - middleware.py:35 - [log_before_model]即将调用模型，带有5条消息。
+2026-03-24 18:17:32,541 - agent - DEBUG - middleware.py:36 - [log_before_model]ToolMessage|[1] The Dual Mechanisms of Spatial Reasoning in Vision-Language Models
+作者：Kelly Cui, Nikhil Prakash, Ayush Raina, David Bau, Antonio Torralba, Tamar Rott Shaham
+发布时间：2026-03-23T17:58:02Z
+链接：http://arxiv.org/abs/2603.22278v1
+摘要：Many multimodal tasks, such as image captioning and visual question answering, require vision-language models (VLMs) to associate objects with their properties and spatial relations. Yet it remains unclear where and how such associations are computed within VLMs. In this work, we show that VLMs rely on two concurrent m...
+
+[2] Little Red and Blue Dots: simply stratified Broad Line Regions
+作者：J. Scholtz, F. D'Eugenio, R. Maiolino, M. Brazzini, H. Übler, X. Ji, M. Perna, F. Sun
+发布时间：2026-03-23T17:57:55Z
+链接：http://arxiv.org/abs/2603.22277v1
+摘要：It has been claimed that a fraction of the so-called Little Red Dots (LRDs) are characterised by exponential broad line profiles, which have been ascribed to broadening from electron scattering by an ionised cocoon. In this work, we investigate the H$α$ broad line profiles of 32 AGN, including Little Red Dots (LRDs), L...
+
+[3] Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration
+作者：Zakaria Mhammedi, James Cohan
+发布时间：2026-03-23T17:56:52Z
+链接：http://arxiv.org/abs/2603.22273v1
+摘要：The process of discovery requires active exploration -- the act of collecting new and informative data. However, efficient autonomous exploration remains a major unsolved problem. The dominant paradigm addresses this challenge by using Reinforcement Learning (RL) to train agents with intrinsic motivation, maximizing a ...
+
+[4] UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos
+作者：Gu Zhang, Qicheng Xu, Haozhe Zhang, Jianhan Ma, Long He, Yiming Bao, Zeyu Ping, Zhecheng Yuan
+发布时间：2026-03-23T17:49:12Z
+链接：http://arxiv.org/abs/2603.22264v1
+摘要：Dexterous manipulation remains challenging due to the cost of collecting real-robot teleoperation data, the heterogeneity of hand embodiments, and the high dimensionality of control. We present UniDex, a robot foundation suite that couples a large-scale robot-centric dataset with a unified vision-language-action (VLA) ...
+
+[5] DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming
+作者：Hung-Chieh Fang, Amber Xie, Jennifer Grannen, Kenneth Llontop, Dorsa Sadigh
+发布时间：2026-03-23T17:49:06Z
+链接：http://arxiv.org/abs/2603.22263v1
+摘要：Performing in-hand, contact-rich, and long-horizon dexterous manipulation remains an unsolved challenge in robotics. Prior hand dexterity works have considered each of these three challenges in isolation, yet do not combine these skills into a single, complex task. To further test the capabilities of dexterity, we prop...
+
+[6] Polymer identification via undetected photons using a low footprint nonlinear interferometer
+作者：Atta Ur Rehman Sherwani, Emma Pearce, Philipp Hildenstein, Felix Mauerhoff, Alexander Sahm, Katrin Paschke, Helen M. Chrzanowski, Sven Ramelow
+发布时间：2026-03-23T17:45:07Z
+链接：http://arxiv.org/abs/2603.22253v1
+摘要：Plastic pollution has become a critical global challenge, with microplastics pervading ecosystems and entering human food chains. Effectively monitoring this widespread contamination demands rapid, reliable, and portable material identification techniques that often elude conventional Raman and FTIR spectroscopy. Undet...
+
+[7] exaCB: Reproducible Continuous Benchmark Collections at Scale Leveraging an Incremental Approach
+作者：Jayesh Badwaik, Mathis Bode, Michal Rajski, Andreas Herten
+发布时间：2026-03-23T17:44:49Z
+链接：http://arxiv.org/abs/2603.22251v1
+摘要：The increasing heterogeneity of high-performance computing (HPC) systems and the transition to exascale architectures require systematic and reproducible performance evaluation across diverse workloads. While continuous integration (CI) ensures functional correctness in software engineering, performance and energy effi...
+
+[8] EgoGroups: A Benchmark For Detecting Social Groups of People in the Wild
+作者：Jeffri Murrugarra-Llerena, Pranav Chitale, Zicheng Liu, Kai Ao, Yujin Ham, Guha Balakrishnan, Paola Cascante-Bonilla
+发布时间：2026-03-23T17:43:49Z
+链接：http://arxiv.org/abs/2603.22249v1
+摘要：Social group detection, or the identification of humans involved in reciprocal interpersonal interactions (e.g., family members, friends, and customers and merchants), is a crucial component of social intelligence needed for agents transacting in the world. The few existing benchmarks for social group detection are lim...
+
+[9] MemDLM: Memory-Enhanced DLM Training
+作者：Zehua Pei, Hui-Ling Zhen, Weizhe Lin, Sinno Jialin Pan, Yunhe Wang, Mingxuan Yuan, Bei Yu
+发布时间：2026-03-23T17:39:56Z
+链接：http://arxiv.org/abs/2603.22241v1
+摘要：Diffusion Language Models (DLMs) offer attractive advantages over Auto-Regressive (AR) models, such as full-attention parallel decoding and flexible generation. However, they suffer from a notable train-inference mismatch: DLMs are trained with a static, single-step masked prediction objective, but deployed through a m...
+
+[10] QLP Data Release Notes 004: TESS-Gaia Light Curve Photometry Implementation
+作者：Glen Petitpas, Jack Haviland, Te Han, Willie Fong, Katharine Hesse, Avi Shporer, Jeroen Audenaert, Daniel Muthukrishna
+发布时间：2026-03-23T17:32:59Z
+链接：http://arxiv.org/abs/2603.22236v1
+摘要：The Quick-Look Pipeline (QLP; Huang et al. 2020, Kunimoto et al. 2021 and references therein) generates light curves for up to 2 million stars every 27.4 days observed by TESS as part of its planet search. As machine learning methods enable deeper searches and scientific priorities shift toward fainter stars, there is ...
